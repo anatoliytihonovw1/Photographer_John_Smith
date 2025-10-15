@@ -152,7 +152,7 @@ function validateEmail(email) {
 // Loading animations
 document.addEventListener('DOMContentLoaded', () => {
     const observerOptions = {
-        threshold: 0.1,
+        threshold: 0,
         rootMargin: '0px 0px -50px 0px'
     };
 
@@ -177,3 +177,4 @@ document.addEventListener('DOMContentLoaded', () => {
 //         this.alt = 'Image failed to load';
 //     });
 // });
+
